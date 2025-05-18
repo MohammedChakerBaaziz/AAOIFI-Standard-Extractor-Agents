@@ -245,11 +245,3 @@ standard_keywords = {
 
 4. **Visualization Issues**
    - For visualization functions to work correctly, make sure matplotlib is properly configured for your environment
-
-## License
-
-[Specify your license information here]
-
-## Contact
-
-[Your contact information or project repository details]
