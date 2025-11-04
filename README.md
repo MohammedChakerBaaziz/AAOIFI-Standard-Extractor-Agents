@@ -1,4 +1,4 @@
-# AAOIFI-Standard-Extractor-Agents
+# AAOIFI-Standard-Extractor-Agents (IsDBI Hackathon)
 
 This project provides an AI-powered system for analyzing Islamic finance transactions using a multi-agent approach to determine the appropriate AAOIFI Financial Accounting Standards (FAS) that apply to a given transaction.
 
